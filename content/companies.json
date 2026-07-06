@@ -1,0 +1,49 @@
+[
+  {
+    "slug": "winmedics",
+    "name": "ウィンメディックス",
+    "summary": "がん患者向けのヨウ素製剤や未公開株の販売を行っていた事業者。がん患者への不適切な働きかけが被害として報告されており、藤森弁護士主導で集団訴訟の動きがある。毎日新聞等、複数メディアで報道された。",
+    "links": [
+      { "label": "集団訴訟について（藤森法律事務所）", "url": "http://fujimori-bengoshi.net/mikoukaikabu.html" },
+      { "label": "毎日新聞報道（2023/3/21）", "url": "https://mainichi.jp/articles/20230321/k00/00m/040/003000c" },
+      { "label": "毎日新聞報道（2023/5/1）", "url": "https://mainichi.jp/articles/20230501/ddm/041/040/090000c" },
+      { "label": "被害者の会（Twitter）", "url": "https://twitter.com/lovemasayosi29" },
+      { "label": "関連記事アカウント「ひろ」（Twitter）", "url": "https://twitter.com/multishouhou" }
+    ],
+    "relatedArticleSlug": "vol22-winmedics-sister"
+  },
+  {
+    "slug": "forever-living",
+    "name": "フォーエバーリビングプロダクツ",
+    "summary": "アロエベラジュース等の健康食品を扱う事業者。被害者の会がTwitterで情報発信を行っている。",
+    "links": [],
+    "relatedArticleSlug": null
+  },
+  {
+    "slug": "natural-power-create",
+    "name": "ナチュラルパワークリエイト",
+    "summary": "佐賀県鳥栖市を拠点とする事業者。マルチ商法と霊感商法的な要素が組み合わさった勧誘が報告されている。",
+    "links": [
+      { "label": "被害者の会（Twitter）", "url": "https://twitter.com/naturalpowercre" }
+    ],
+    "relatedArticleSlug": null
+  },
+  {
+    "slug": "itech-international",
+    "name": "アイテックインターナショナル",
+    "summary": "化粧品・水素生成器等を扱う事業者。消費者庁より行政処分歴がある。",
+    "links": [
+      { "label": "消費者庁の処分について", "url": "https://www.caa.go.jp/notice/assets/consumer_transaction_cms203_210826_01.pdf" },
+      { "label": "関連オープンチャット（LINE）", "url": "https://line.me/ti/g2/wRkLw_4W9jcIn6QXkr_9jtTEcLVbWAlLuo3RbQ" },
+      { "label": "関連アカウント「カモネちゃん」（Twitter）", "url": "https://twitter.com/ka30ne" }
+    ],
+    "relatedArticleSlug": null
+  },
+  {
+    "slug": "acce",
+    "name": "アッチェ",
+    "summary": "水素サプリメントの販売を行う事業者。",
+    "links": [],
+    "relatedArticleSlug": null
+  }
+]

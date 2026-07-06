@@ -1,0 +1,49 @@
+[
+  {
+    "category": "公的機関・相談窓口",
+    "items": [
+      { "label": "消費生活センター（消費者ホットライン）", "url": "tel:188", "note": "契約取消等の相談。局番なしの「188」" },
+      { "label": "法テラス 霊感商法等対応ダイヤル", "url": "https://www.houterasu.or.jp/", "note": "霊感商法や高額献金等でお困りの方向け" },
+      { "label": "日本クレジットカウンセリング協会", "url": "https://www.jccps.or.jp/", "note": "多重債務の任意整理等の相談" },
+      { "label": "厚生労働省 精神保健福祉センター", "url": "https://www.mhlw.go.jp/", "note": "こころの健康に関する専門的相談" },
+      { "label": "よりそいホットライン／いのちの電話", "url": "tel:0570783556", "note": "つらいとき・自殺念慮があるときの相談窓口（0570-783-556）" },
+      { "label": "悪徳商法被害者対策委員会 堺次夫事務所", "url": "", "note": "1975年からマルチ商法被害対策に従事" },
+      { "label": "内閣府 消費者委員会 意見受付", "url": "", "note": "消費者問題の調査・審議機関" },
+      { "label": "医療機関ネットパトロール", "url": "", "note": "医療機関ウェブサイトの不実表示情報提供" },
+      { "label": "東京くらしWEB：悪質事業者通報サイト", "url": "", "note": "都内の不適正取引事業者への通報" },
+      { "label": "消費者庁：特定商取引法", "url": "https://www.caa.go.jp/policies/policy/consumer_transaction/", "note": "マルチ商法（連鎖販売取引）の規定法" },
+      { "label": "警視庁：悪質商法一覧", "url": "https://www.keishicho.metro.tokyo.lg.jp/", "note": "マルチ商法関連情報" },
+      { "label": "特定商取引法ガイド：連鎖販売取引", "url": "https://www.no-trouble.caa.go.jp/", "note": "法律解説" },
+      { "label": "経済産業局", "url": "https://www.meti.go.jp/intro/consult/a_main_01.html", "note": "違法性の確認・相談窓口" }
+    ]
+  },
+  {
+    "category": "書籍",
+    "items": [
+      { "label": "『妻がマルチ商法にハマって家庭崩壊した僕の話。』（ズュータン）", "url": "http://www.amazon.co.jp/dp/4591168425", "note": "" },
+      { "label": "『いつのまにか自分の幸せは、マルチにとって都合のいい幸せに書き換えられていた』（夢子）", "url": "http://www.amazon.co.jp/dp/B0BWF68ZNP", "note": "" },
+      { "label": "『なぜ、人は操られ支配されるのか』（西田公昭）", "url": "http://www.amazon.co.jp/dp/486581213X", "note": "" },
+      { "label": "『マルチの子』（西尾潤）", "url": "http://www.amazon.co.jp/dp/4198653011", "note": "" },
+      { "label": "『あなたを陰謀論者にする言葉』（雨宮純）", "url": "http://www.amazon.co.jp/dp/4046070501", "note": "" },
+      { "label": "『みんなの宗教2世問題』（横道誠 編）", "url": "http://www.amazon.co.jp/dp/4794973535", "note": "" }
+    ]
+  },
+  {
+    "category": "ブログ・note",
+    "items": [
+      { "label": "消費生活相談員yuriさまのブログ", "url": "https://note.com/syoyuri", "note": "" },
+      { "label": "夢子さま（元リーダー販売員）のブログ", "url": "https://multi-mlm-blog1.com/", "note": "" },
+      { "label": "雨宮純さまのnote", "url": "https://note.com/caffelover/", "note": "" },
+      { "label": "kaedenohaさまのブログ", "url": "https://kaedenoha.com/", "note": "" },
+      { "label": "さとちんさまのブログ", "url": "https://ameblo.jp/kokotan2904/", "note": "" }
+    ]
+  },
+  {
+    "category": "その他メディア",
+    "items": [
+      { "label": "WEB漫画『マルチ商法ダメ、ゼッタイのお話』（小咲もも）", "url": "https://togetter.com/li/1265127", "note": "" },
+      { "label": "消費者法ニュース", "url": "https://clnn.org/", "note": "" },
+      { "label": "日本消費経済新聞", "url": "https://www.nc-news.com/", "note": "" }
+    ]
+  }
+]
